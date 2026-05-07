@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.local
+.env.docker
+.git
+.idea
+__pycache__
+*.log
+venv
+target
+.mvn
+bin
+obj

@@ -1,0 +1,5033 @@
+{
+    "version": "3.0",
+    "last_updated": "2026-02-23",
+    "total_crop_count": 71,
+    "disease_treatments": {
+        "Rice Blast": "Tricyclazole 75% WP",
+        "Leaf Folder": "Cartap Hydrochloride 50% SP",
+        "Stem Borer": "Chlorantraniliprole 18.5% SC",
+        "Aphids": "Imidacloprid 17.8% SL",
+        "Leaf Miner": "Abamectin 1.9% EC"
+    },
+    "crops": {
+        "Rice": {
+            "category": "Cereal",
+            "duration_days": 165,
+            "water_requirement": "low",
+            "season": [
+                "KHARIF",
+                "PERENNIAL"
+            ],
+            "suitable_soil": [
+                "Alluvial Soil",
+                "Sandy Loam",
+                "Red Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 87.78,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 116.86,
+                    "dap_kg_per_acre": 47.24,
+                    "potash_kg_per_acre": 9.24
+                },
+                "pesticide_liters_per_acre": 3.78
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 17.02,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 3946,
+                "msp": 4503
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.01,
+                "Punjab": 1.17,
+                "Maharashtra": 1.14,
+                "Karnataka": 0.86,
+                "Uttar Pradesh": 1.11
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.63,
+                "flood_risk": 0.74,
+                "heat_stress_risk": 0.69
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 40,
+                "organic_transition_support": false
+            },
+            "seed_varieties": {
+                "MTU 1010": {
+                    "seed_rate_multiplier": 1.0,
+                    "yield_multiplier": 1.0,
+                    "cost_multiplier": 1.0,
+                    "description": "Cotton Dora Sannalu - High yield, short duration"
+                },
+                "BPT 5204": {
+                    "seed_rate_multiplier": 1.0,
+                    "yield_multiplier": 1.05,
+                    "cost_multiplier": 1.1,
+                    "description": "Samba Mahsuri - Premium quality, fine grain"
+                },
+                "NLR 34449": {
+                    "seed_rate_multiplier": 1.0,
+                    "yield_multiplier": 1.0,
+                    "cost_multiplier": 1.0,
+                    "description": "Popular variety with good pest resistance"
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 1.0,
+                    "yield_multiplier": 1.0,
+                    "cost_multiplier": 1.0
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate_dsr": 11.0,
+                "seed_rate_transplanted": 20.0,
+                "seed_treatment": "Carbendazim 50% WP (2g per 1kg seed)",
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 37.5,
+                        "MOP": 22.5,
+                        "Zinc Sulphate": 10.0
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 20,
+                            "Urea": 30.0
+                        },
+                        {
+                            "days": 45,
+                            "Urea": 30.0
+                        }
+                    ]
+                },
+                "herbicides": {
+                    "pre_emergence": "Pretilachlor 50% EC (500ml) or Butachlor 50% EC (1.2L)",
+                    "post_emergence": "Bispyribac Sodium 10% SC (Nominee Gold) (100ml)"
+                },
+                "pest_control": {
+                    "stem_borer": "Cartap Hydrochloride 4G (10kg) or Coragen (60ml)",
+                    "bph": "Pymetrozine (Chess) (120g) or Dinotefuran (Token) (80g)",
+                    "blast": "Tricyclazole 75% WP (120g) or Hexaconazole 5% EC (400ml)"
+                }
+            }
+        },
+        "Wheat": {
+            "category": "Cereal",
+            "duration_days": 275,
+            "water_requirement": "low",
+            "season": [
+                "KHARIF",
+                "RABI"
+            ],
+            "suitable_soil": [
+                "Sandy Loam",
+                "Red Soil",
+                "Black Cotton Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 31.37,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 117.39,
+                    "dap_kg_per_acre": 59.72,
+                    "potash_kg_per_acre": 20.23
+                },
+                "pesticide_liters_per_acre": 2.91
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 21.3,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 3281,
+                "msp": 2550
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.04,
+                "Punjab": 0.99,
+                "Maharashtra": 1.23,
+                "Karnataka": 1.11,
+                "Uttar Pradesh": 0.94
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.24,
+                "flood_risk": 0.66,
+                "heat_stress_risk": 0.74
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 60,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "HD 2189": {
+                    "seed_rate_multiplier": 1.0,
+                    "yield_multiplier": 1.0,
+                    "cost_multiplier": 1.0
+                },
+                "HI 1544": {
+                    "seed_rate_multiplier": 1.0,
+                    "yield_multiplier": 1.05,
+                    "cost_multiplier": 1.0,
+                    "description": "Purna variety"
+                },
+                "GW 322": {
+                    "seed_rate_multiplier": 1.0,
+                    "yield_multiplier": 1.0,
+                    "cost_multiplier": 1.0
+                },
+                "Lok-1": {
+                    "seed_rate_multiplier": 1.0,
+                    "yield_multiplier": 1.0,
+                    "cost_multiplier": 0.9
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 1.0,
+                    "yield_multiplier": 1.0,
+                    "cost_multiplier": 1.0
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 40.0,
+                "seed_treatment": "Carboxin + Thiram (Vitavax Power) (2.5g per 1kg seed)",
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 50.0,
+                        "MOP": 20.0,
+                        "Zinc Sulphate": 10.0
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 21,
+                            "Urea": 37.5
+                        },
+                        {
+                            "days": 45,
+                            "Urea": 27.5
+                        }
+                    ]
+                },
+                "herbicides": {
+                    "pre_emergence": "Pendimethalin 30% EC (1L)",
+                    "post_emergence": "Sulfosulfuron 75% WG (13g) or Metsulfuron Methyl 20% WP (8g)"
+                },
+                "pest_control": {
+                    "termite": "Chlorpyriphos 20% EC (1L per acre via irrigation)",
+                    "aphids": "Imidacloprid 17.8% SL (60ml)",
+                    "rust": "Propiconazole 25% EC (Tilt) (200ml)"
+                }
+            }
+        },
+        "Maize": {
+            "category": "Cereal",
+            "duration_days": 175,
+            "water_requirement": "high",
+            "season": [
+                "KHARIF",
+                "SUMMER"
+            ],
+            "suitable_soil": [
+                "Red Soil",
+                "Loamy Soil",
+                "Clay Loam"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 70.63,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "Urea": 77.37,
+                    "DAP": 38.25,
+                    "Potash": 7.23
+                },
+                "pesticide_liters_per_acre": 4.43
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 22.06,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 5299,
+                "msp": 3146
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 0.98,
+                "Punjab": 1.12,
+                "Maharashtra": 0.95,
+                "Karnataka": 1.03,
+                "Uttar Pradesh": 1.15
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.7,
+                "flood_risk": 0.26,
+                "heat_stress_risk": 0.15
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 50,
+                "organic_transition_support": false
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 1.02,
+                    "yield_multiplier": 1.29,
+                    "cost_multiplier": 1.36,
+                    "disease_resistance_index": 0.52
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 0.97,
+                    "yield_multiplier": 0.92,
+                    "cost_multiplier": 0.97,
+                    "disease_resistance_index": 0.56
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 1.12,
+                    "yield_multiplier": 1.25,
+                    "cost_multiplier": 1.11,
+                    "disease_resistance_index": 0.78
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.02,
+                    "yield_multiplier": 1.19,
+                    "cost_multiplier": 0.95,
+                    "disease_resistance_index": 0.54
+                }
+            }
+        },
+        "Barley": {
+            "category": "Cereal",
+            "duration_days": 309,
+            "water_requirement": "low",
+            "season": [
+                "KHARIF"
+            ],
+            "suitable_soil": [
+                "Sandy Loam",
+                "Alluvial Soil",
+                "Black Cotton Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 45.58,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "Urea": 45.51,
+                    "DAP": 41.62,
+                    "Potash": 58.04
+                },
+                "pesticide_liters_per_acre": 2.85
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 21.16,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 2847,
+                "msp": 6594
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.21,
+                "Punjab": 0.97,
+                "Maharashtra": 0.9,
+                "Karnataka": 1.17,
+                "Uttar Pradesh": 1.1
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.32,
+                "flood_risk": 0.53,
+                "heat_stress_risk": 0.24
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 40,
+                "organic_transition_support": false
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.9,
+                    "yield_multiplier": 1.3,
+                    "cost_multiplier": 0.84,
+                    "disease_resistance_index": 0.73
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 1.06,
+                    "yield_multiplier": 1.0,
+                    "cost_multiplier": 1.34,
+                    "disease_resistance_index": 0.66
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 0.81,
+                    "yield_multiplier": 1.01,
+                    "cost_multiplier": 0.88,
+                    "disease_resistance_index": 0.75
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.11,
+                    "yield_multiplier": 1.19,
+                    "cost_multiplier": 0.9,
+                    "disease_resistance_index": 0.5
+                }
+            }
+        },
+        "Sorghum": {
+            "category": "Cereal",
+            "duration_days": 288,
+            "water_requirement": "very_high",
+            "season": [
+                "RABI"
+            ],
+            "suitable_soil": [
+                "Red Soil",
+                "Loamy Soil",
+                "Alluvial Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 64.24,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "Urea": 115.23,
+                    "DAP": 57.22,
+                    "Potash": 15.22
+                },
+                "pesticide_liters_per_acre": 4.89
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 23.67,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 6014,
+                "msp": 3101
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.15,
+                "Punjab": 1.02,
+                "Maharashtra": 1.01,
+                "Karnataka": 1.11,
+                "Uttar Pradesh": 1.05
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.56,
+                "flood_risk": 0.78,
+                "heat_stress_risk": 0.39
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 50,
+                "organic_transition_support": false
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.92,
+                    "yield_multiplier": 1.23,
+                    "cost_multiplier": 1.2,
+                    "disease_resistance_index": 0.52
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 0.89,
+                    "yield_multiplier": 1.03,
+                    "cost_multiplier": 1.33,
+                    "disease_resistance_index": 0.56
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 0.92,
+                    "yield_multiplier": 1.01,
+                    "cost_multiplier": 0.84,
+                    "disease_resistance_index": 0.88
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.1,
+                    "yield_multiplier": 1.25,
+                    "cost_multiplier": 1.11,
+                    "disease_resistance_index": 0.65
+                }
+            }
+        },
+        "Pearl Millet": {
+            "category": "Cereal",
+            "duration_days": 190,
+            "water_requirement": "very_high",
+            "season": [
+                "SUMMER"
+            ],
+            "suitable_soil": [
+                "Alluvial Soil",
+                "Black Cotton Soil",
+                "Loamy Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 79.9,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "Urea": 91.02,
+                    "DAP": 12.36,
+                    "Potash": 32.87
+                },
+                "pesticide_liters_per_acre": 5.44
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 14.86,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 2604,
+                "msp": 4643
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 0.98,
+                "Punjab": 1.0,
+                "Maharashtra": 1.06,
+                "Karnataka": 1.06,
+                "Uttar Pradesh": 1.01
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.63,
+                "flood_risk": 0.77,
+                "heat_stress_risk": 0.14
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 60,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.92,
+                    "yield_multiplier": 1.13,
+                    "cost_multiplier": 1.01,
+                    "disease_resistance_index": 0.87
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 0.86,
+                    "yield_multiplier": 1.12,
+                    "cost_multiplier": 1.19,
+                    "disease_resistance_index": 0.76
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 1.05,
+                    "yield_multiplier": 1.01,
+                    "cost_multiplier": 1.19,
+                    "disease_resistance_index": 0.86
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 0.95,
+                    "yield_multiplier": 1.21,
+                    "cost_multiplier": 0.8,
+                    "disease_resistance_index": 0.88
+                }
+            }
+        },
+        "Finger Millet": {
+            "category": "Cereal",
+            "duration_days": 209,
+            "water_requirement": "high",
+            "season": [
+                "SUMMER",
+                "PERENNIAL"
+            ],
+            "suitable_soil": [
+                "Alluvial Soil",
+                "Sandy Loam",
+                "Black Cotton Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 22.4,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "Urea": 102.67,
+                    "DAP": 36.01,
+                    "Potash": 40.78
+                },
+                "pesticide_liters_per_acre": 3.93
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 12.73,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 1580,
+                "msp": 5973
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 0.91,
+                "Punjab": 1.06,
+                "Maharashtra": 1.02,
+                "Karnataka": 0.89,
+                "Uttar Pradesh": 0.94
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.26,
+                "flood_risk": 0.55,
+                "heat_stress_risk": 0.55
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 40,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.87,
+                    "yield_multiplier": 0.99,
+                    "cost_multiplier": 1.03,
+                    "disease_resistance_index": 0.64
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 0.84,
+                    "yield_multiplier": 1.28,
+                    "cost_multiplier": 1.49,
+                    "disease_resistance_index": 0.61
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 0.86,
+                    "yield_multiplier": 1.01,
+                    "cost_multiplier": 1.38,
+                    "disease_resistance_index": 0.8
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 0.84,
+                    "yield_multiplier": 1.29,
+                    "cost_multiplier": 0.99,
+                    "disease_resistance_index": 0.7
+                }
+            }
+        },
+        "Foxtail Millet": {
+            "category": "Cereal",
+            "duration_days": 230,
+            "water_requirement": "medium",
+            "season": [
+                "PERENNIAL",
+                "SUMMER"
+            ],
+            "suitable_soil": [
+                "Loamy Soil",
+                "Black Cotton Soil",
+                "Clay Loam"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 84.92,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 27.94,
+                    "dap_kg_per_acre": 10.45,
+                    "potash_kg_per_acre": 55.63
+                },
+                "pesticide_liters_per_acre": 2.45
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 16.29,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 3429,
+                "msp": 2997
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 0.91,
+                "Punjab": 0.98,
+                "Maharashtra": 0.93,
+                "Karnataka": 0.9,
+                "Uttar Pradesh": 1.13
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.4,
+                "flood_risk": 0.31,
+                "heat_stress_risk": 0.22
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 60,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 1.08,
+                    "yield_multiplier": 0.92,
+                    "cost_multiplier": 0.83,
+                    "disease_resistance_index": 0.73
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 1.1,
+                    "yield_multiplier": 1.29,
+                    "cost_multiplier": 0.99,
+                    "disease_resistance_index": 0.84
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 1.03,
+                    "yield_multiplier": 1.26,
+                    "cost_multiplier": 1.1,
+                    "disease_resistance_index": 0.57
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.14,
+                    "yield_multiplier": 1.11,
+                    "cost_multiplier": 1.41,
+                    "disease_resistance_index": 0.62
+                }
+            }
+        },
+        "Little Millet": {
+            "category": "Cereal",
+            "duration_days": 208,
+            "water_requirement": "high",
+            "season": [
+                "PERENNIAL",
+                "RABI"
+            ],
+            "suitable_soil": [
+                "Clay Loam",
+                "Alluvial Soil",
+                "Sandy Loam"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 21.88,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 63.3,
+                    "dap_kg_per_acre": 66.94,
+                    "potash_kg_per_acre": 56.2
+                },
+                "pesticide_liters_per_acre": 5.99
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 24.38,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 3069,
+                "msp": 2575
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 0.96,
+                "Punjab": 1.04,
+                "Maharashtra": 0.93,
+                "Karnataka": 1.1,
+                "Uttar Pradesh": 1.02
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.47,
+                "flood_risk": 0.73,
+                "heat_stress_risk": 0.25
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 40,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.85,
+                    "yield_multiplier": 1.15,
+                    "cost_multiplier": 0.81,
+                    "disease_resistance_index": 0.59
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 1.18,
+                    "yield_multiplier": 1.13,
+                    "cost_multiplier": 1.18,
+                    "disease_resistance_index": 0.52
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 0.86,
+                    "yield_multiplier": 1.03,
+                    "cost_multiplier": 0.83,
+                    "disease_resistance_index": 0.53
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.0,
+                    "yield_multiplier": 0.92,
+                    "cost_multiplier": 1.42,
+                    "disease_resistance_index": 0.83
+                }
+            }
+        },
+        "Barnyard Millet": {
+            "category": "Cereal",
+            "duration_days": 189,
+            "water_requirement": "high",
+            "season": [
+                "SUMMER",
+                "RABI"
+            ],
+            "suitable_soil": [
+                "Red Soil",
+                "Black Cotton Soil",
+                "Loamy Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 67.06,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 97.07,
+                    "dap_kg_per_acre": 27.02,
+                    "potash_kg_per_acre": 13.57
+                },
+                "pesticide_liters_per_acre": 5.6
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 17.67,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 7162,
+                "msp": 6220
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.22,
+                "Punjab": 0.96,
+                "Maharashtra": 1.12,
+                "Karnataka": 0.88,
+                "Uttar Pradesh": 1.11
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.46,
+                "flood_risk": 0.39,
+                "heat_stress_risk": 0.59
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 60,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.81,
+                    "yield_multiplier": 1.11,
+                    "cost_multiplier": 1.46,
+                    "disease_resistance_index": 0.69
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 1.01,
+                    "yield_multiplier": 1.24,
+                    "cost_multiplier": 0.91,
+                    "disease_resistance_index": 0.66
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 0.87,
+                    "yield_multiplier": 1.29,
+                    "cost_multiplier": 1.46,
+                    "disease_resistance_index": 0.85
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 0.89,
+                    "yield_multiplier": 1.15,
+                    "cost_multiplier": 1.39,
+                    "disease_resistance_index": 0.95
+                }
+            }
+        },
+        "Chickpea": {
+            "category": "Pulse",
+            "duration_days": 184,
+            "water_requirement": "medium",
+            "season": [
+                "KHARIF",
+                "SUMMER"
+            ],
+            "suitable_soil": [
+                "Black Cotton Soil",
+                "Loamy Soil",
+                "Red Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 57.2,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 77.89,
+                    "dap_kg_per_acre": 20.83,
+                    "potash_kg_per_acre": 13.94
+                },
+                "pesticide_liters_per_acre": 2.92
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 23.22,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 4033,
+                "msp": 2210
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.03,
+                "Punjab": 1.08,
+                "Maharashtra": 0.9,
+                "Karnataka": 0.96,
+                "Uttar Pradesh": 0.86
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.34,
+                "flood_risk": 0.37,
+                "heat_stress_risk": 0.25
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 60,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 1.07,
+                    "yield_multiplier": 1.02,
+                    "cost_multiplier": 1.29,
+                    "disease_resistance_index": 0.78
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 1.07,
+                    "yield_multiplier": 1.04,
+                    "cost_multiplier": 1.48,
+                    "disease_resistance_index": 0.67
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 0.83,
+                    "yield_multiplier": 1.05,
+                    "cost_multiplier": 1.22,
+                    "disease_resistance_index": 0.61
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 0.85,
+                    "yield_multiplier": 1.15,
+                    "cost_multiplier": 0.99,
+                    "disease_resistance_index": 0.83
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 35.0,
+                "seed_treatment": "Rhizobium + PSB @ 200g each per 10kg seed",
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 40.0,
+                        "Urea": 10.0
+                    }
+                }
+            }
+        },
+        "Pigeon Pea": {
+            "category": "Pulse",
+            "duration_days": 296,
+            "water_requirement": "very_high",
+            "season": [
+                "PERENNIAL",
+                "SUMMER"
+            ],
+            "suitable_soil": [
+                "Alluvial Soil",
+                "Sandy Loam",
+                "Black Cotton Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 66.48,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 15.92,
+                    "dap_kg_per_acre": 46.69,
+                    "potash_kg_per_acre": 13.48
+                },
+                "pesticide_liters_per_acre": 4.65
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 19.81,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 3489,
+                "msp": 4765
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 0.88,
+                "Punjab": 1.0,
+                "Maharashtra": 1.07,
+                "Karnataka": 1.0,
+                "Uttar Pradesh": 0.96
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.47,
+                "flood_risk": 0.22,
+                "heat_stress_risk": 0.66
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 60,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 1.06,
+                    "yield_multiplier": 1.12,
+                    "cost_multiplier": 0.84,
+                    "disease_resistance_index": 0.68
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 1.09,
+                    "yield_multiplier": 0.98,
+                    "cost_multiplier": 1.34,
+                    "disease_resistance_index": 0.83
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 1.05,
+                    "yield_multiplier": 1.19,
+                    "cost_multiplier": 0.95,
+                    "disease_resistance_index": 0.53
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.18,
+                    "yield_multiplier": 0.95,
+                    "cost_multiplier": 1.18,
+                    "disease_resistance_index": 0.59
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 6.0,
+                "seed_treatment": "Trichoderma @ 4g/kg seed",
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 40.0,
+                        "Urea": 10.0
+                    }
+                }
+            }
+        },
+        "Green Gram": {
+            "category": "Pulse",
+            "duration_days": 346,
+            "water_requirement": "very_high",
+            "season": [
+                "SUMMER",
+                "KHARIF"
+            ],
+            "suitable_soil": [
+                "Sandy Loam",
+                "Black Cotton Soil",
+                "Loamy Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 21.36,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 87.57,
+                    "dap_kg_per_acre": 54.09,
+                    "potash_kg_per_acre": 36.85
+                },
+                "pesticide_liters_per_acre": 3.49
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 7.27,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 2354,
+                "msp": 2448
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.12,
+                "Punjab": 0.98,
+                "Maharashtra": 1.24,
+                "Karnataka": 1.12,
+                "Uttar Pradesh": 1.21
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.32,
+                "flood_risk": 0.41,
+                "heat_stress_risk": 0.53
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 50,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.81,
+                    "yield_multiplier": 1.2,
+                    "cost_multiplier": 1.19,
+                    "disease_resistance_index": 0.93
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 0.97,
+                    "yield_multiplier": 1.08,
+                    "cost_multiplier": 0.88,
+                    "disease_resistance_index": 0.54
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 0.99,
+                    "yield_multiplier": 1.17,
+                    "cost_multiplier": 1.47,
+                    "disease_resistance_index": 0.82
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 0.88,
+                    "yield_multiplier": 1.21,
+                    "cost_multiplier": 1.37,
+                    "disease_resistance_index": 0.69
+                }
+            }
+        },
+        "Black Gram": {
+            "category": "Pulse",
+            "duration_days": 234,
+            "water_requirement": "low",
+            "season": [
+                "KHARIF",
+                "SUMMER"
+            ],
+            "suitable_soil": [
+                "Clay Loam",
+                "Black Cotton Soil",
+                "Red Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 34.95,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 26.49,
+                    "dap_kg_per_acre": 57.39,
+                    "potash_kg_per_acre": 26.94
+                },
+                "pesticide_liters_per_acre": 1.16
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 16.49,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 3473,
+                "msp": 4235
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.14,
+                "Punjab": 1.08,
+                "Maharashtra": 0.95,
+                "Karnataka": 1.17,
+                "Uttar Pradesh": 1.21
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.59,
+                "flood_risk": 0.49,
+                "heat_stress_risk": 0.4
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 60,
+                "organic_transition_support": false
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.99,
+                    "yield_multiplier": 1.3,
+                    "cost_multiplier": 1.03,
+                    "disease_resistance_index": 0.94
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 1.09,
+                    "yield_multiplier": 0.92,
+                    "cost_multiplier": 1.35,
+                    "disease_resistance_index": 0.86
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 1.09,
+                    "yield_multiplier": 1.08,
+                    "cost_multiplier": 0.92,
+                    "disease_resistance_index": 0.69
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.07,
+                    "yield_multiplier": 1.18,
+                    "cost_multiplier": 1.16,
+                    "disease_resistance_index": 0.72
+                }
+            }
+        },
+        "Lentil": {
+            "category": "Pulse",
+            "duration_days": 226,
+            "water_requirement": "very_high",
+            "season": [
+                "KHARIF",
+                "PERENNIAL"
+            ],
+            "suitable_soil": [
+                "Sandy Loam",
+                "Black Cotton Soil",
+                "Alluvial Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 21.65,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 98.98,
+                    "dap_kg_per_acre": 62.43,
+                    "potash_kg_per_acre": 37.98
+                },
+                "pesticide_liters_per_acre": 4.69
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 13.67,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 1635,
+                "msp": 5348
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.07,
+                "Punjab": 1.15,
+                "Maharashtra": 1.19,
+                "Karnataka": 0.89,
+                "Uttar Pradesh": 0.91
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.6,
+                "flood_risk": 0.54,
+                "heat_stress_risk": 0.27
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 40,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 1.09,
+                    "yield_multiplier": 1.21,
+                    "cost_multiplier": 1.46,
+                    "disease_resistance_index": 0.88
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 1.15,
+                    "yield_multiplier": 1.15,
+                    "cost_multiplier": 1.14,
+                    "disease_resistance_index": 0.72
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 0.82,
+                    "yield_multiplier": 1.06,
+                    "cost_multiplier": 0.94,
+                    "disease_resistance_index": 0.73
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.19,
+                    "yield_multiplier": 1.2,
+                    "cost_multiplier": 1.25,
+                    "disease_resistance_index": 0.6
+                }
+            }
+        },
+        "Field Pea": {
+            "category": "Pulse",
+            "duration_days": 102,
+            "water_requirement": "very_high",
+            "season": [
+                "KHARIF",
+                "SUMMER"
+            ],
+            "suitable_soil": [
+                "Black Cotton Soil",
+                "Sandy Loam",
+                "Red Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 99.31,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 116.94,
+                    "dap_kg_per_acre": 73.15,
+                    "potash_kg_per_acre": 30.64
+                },
+                "pesticide_liters_per_acre": 2.68
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 8.11,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 4627,
+                "msp": 4319
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.0,
+                "Punjab": 0.99,
+                "Maharashtra": 0.94,
+                "Karnataka": 0.99,
+                "Uttar Pradesh": 0.89
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.65,
+                "flood_risk": 0.2,
+                "heat_stress_risk": 0.28
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 60,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.86,
+                    "yield_multiplier": 1.08,
+                    "cost_multiplier": 1.07,
+                    "disease_resistance_index": 0.85
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 1.14,
+                    "yield_multiplier": 1.1,
+                    "cost_multiplier": 1.02,
+                    "disease_resistance_index": 0.71
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 1.01,
+                    "yield_multiplier": 1.18,
+                    "cost_multiplier": 0.87,
+                    "disease_resistance_index": 0.76
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 0.9,
+                    "yield_multiplier": 1.1,
+                    "cost_multiplier": 1.1,
+                    "disease_resistance_index": 0.85
+                }
+            }
+        },
+        "Horse Gram": {
+            "category": "Pulse",
+            "duration_days": 120,
+            "water_requirement": "low",
+            "season": [
+                "KHARIF",
+                "RABI"
+            ],
+            "suitable_soil": [
+                "Red Soil",
+                "Black Cotton Soil",
+                "Sandy Loam"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 8.0,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 20
+                }
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 18.72,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 3376,
+                "msp": 3966
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.12,
+                "Punjab": 1.12,
+                "Maharashtra": 1.05,
+                "Karnataka": 1.23,
+                "Uttar Pradesh": 0.89
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.1,
+                "flood_risk": 0.71,
+                "heat_stress_risk": 0.38
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 60,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.9,
+                    "yield_multiplier": 1.02,
+                    "cost_multiplier": 0.8,
+                    "disease_resistance_index": 0.88
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 1.17,
+                    "yield_multiplier": 1.19,
+                    "cost_multiplier": 1.11,
+                    "disease_resistance_index": 0.78
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 1.05,
+                    "yield_multiplier": 1.0,
+                    "cost_multiplier": 1.24,
+                    "disease_resistance_index": 0.76
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.17,
+                    "yield_multiplier": 0.96,
+                    "cost_multiplier": 1.13,
+                    "disease_resistance_index": 0.56
+                }
+            }
+        },
+        "Soybean": {
+            "category": "Oilseed",
+            "duration_days": 229,
+            "water_requirement": "high",
+            "season": [
+                "SUMMER",
+                "RABI"
+            ],
+            "suitable_soil": [
+                "Alluvial Soil",
+                "Sandy Loam",
+                "Clay Loam"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 41.33,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 23.89,
+                    "dap_kg_per_acre": 24.37,
+                    "potash_kg_per_acre": 30.98
+                },
+                "pesticide_liters_per_acre": 3.97
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 20.83,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 5688,
+                "msp": 4133
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 0.98,
+                "Punjab": 1.12,
+                "Maharashtra": 1.01,
+                "Karnataka": 0.92,
+                "Uttar Pradesh": 1.07
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.73,
+                "flood_risk": 0.71,
+                "heat_stress_risk": 0.5
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 40,
+                "organic_transition_support": false
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.97,
+                    "yield_multiplier": 1.07,
+                    "cost_multiplier": 1.43,
+                    "disease_resistance_index": 0.82
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 1.19,
+                    "yield_multiplier": 1.15,
+                    "cost_multiplier": 1.31,
+                    "disease_resistance_index": 0.95
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 0.9,
+                    "yield_multiplier": 0.97,
+                    "cost_multiplier": 1.36,
+                    "disease_resistance_index": 0.85
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.04,
+                    "yield_multiplier": 0.93,
+                    "cost_multiplier": 1.13,
+                    "disease_resistance_index": 0.62
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 30.0,
+                "seed_treatment": "Carboxin + Thiram @ 2g/kg seed",
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 50.0,
+                        "MOP": 20.0,
+                        "Sulphur": 10.0
+                    }
+                },
+                "pest_control": {
+                    "girdle_beetle": "Thiacloprid 21.7% SC @ 250ml/acre"
+                }
+            }
+        },
+        "Groundnut": {
+            "category": "Oilseed",
+            "duration_days": 254,
+            "water_requirement": "high",
+            "season": [
+                "KHARIF"
+            ],
+            "suitable_soil": [
+                "Loamy Soil",
+                "Alluvial Soil",
+                "Clay Loam"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 17.05,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 46.31,
+                    "dap_kg_per_acre": 68.62,
+                    "potash_kg_per_acre": 14.52
+                },
+                "pesticide_liters_per_acre": 1.31
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 14.89,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 5341,
+                "msp": 3995
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 0.97,
+                "Punjab": 1.09,
+                "Maharashtra": 0.87,
+                "Karnataka": 1.13,
+                "Uttar Pradesh": 1.11
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.14,
+                "flood_risk": 0.5,
+                "heat_stress_risk": 0.58
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 50,
+                "organic_transition_support": false
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.93,
+                    "yield_multiplier": 1.03,
+                    "cost_multiplier": 1.24,
+                    "disease_resistance_index": 0.82
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 1.12,
+                    "yield_multiplier": 1.17,
+                    "cost_multiplier": 1.11,
+                    "disease_resistance_index": 0.83
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 1.09,
+                    "yield_multiplier": 1.09,
+                    "cost_multiplier": 0.84,
+                    "disease_resistance_index": 0.6
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 0.81,
+                    "yield_multiplier": 1.11,
+                    "cost_multiplier": 1.31,
+                    "disease_resistance_index": 0.82
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 60.0,
+                "seed_treatment": "Tebuconazole @ 1.5g/kg seed",
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 50.0,
+                        "MOP": 40.0,
+                        "Gypsum": 200.0
+                    }
+                }
+            }
+        },
+        "Mustard": {
+            "category": "Oilseed",
+            "duration_days": 82,
+            "water_requirement": "high",
+            "season": [
+                "KHARIF",
+                "SUMMER"
+            ],
+            "suitable_soil": [
+                "Loamy Soil",
+                "Black Cotton Soil",
+                "Alluvial Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 64.78,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 70.28,
+                    "dap_kg_per_acre": 79.42,
+                    "potash_kg_per_acre": 54.3
+                },
+                "pesticide_liters_per_acre": 3.54
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 5.57,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 6493,
+                "msp": 4776
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.25,
+                "Punjab": 0.92,
+                "Maharashtra": 0.91,
+                "Karnataka": 1.15,
+                "Uttar Pradesh": 0.97
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.4,
+                "flood_risk": 0.23,
+                "heat_stress_risk": 0.46
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 40,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.99,
+                    "yield_multiplier": 1.12,
+                    "cost_multiplier": 1.32,
+                    "disease_resistance_index": 0.82
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 0.84,
+                    "yield_multiplier": 0.99,
+                    "cost_multiplier": 1.07,
+                    "disease_resistance_index": 0.87
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 0.88,
+                    "yield_multiplier": 0.99,
+                    "cost_multiplier": 1.22,
+                    "disease_resistance_index": 0.77
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.15,
+                    "yield_multiplier": 1.18,
+                    "cost_multiplier": 1.1,
+                    "disease_resistance_index": 0.79
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 2.0,
+                "seed_treatment": "Metalaxyl 35% SD @ 6g/kg seed",
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 40.0,
+                        "Urea": 30.0,
+                        "Sulphur": 10.0
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 35,
+                            "Urea": 30.0
+                        }
+                    ]
+                }
+            }
+        },
+        "Sunflower": {
+            "category": "Oilseed",
+            "duration_days": 324,
+            "water_requirement": "very_high",
+            "season": [
+                "SUMMER"
+            ],
+            "suitable_soil": [
+                "Alluvial Soil",
+                "Sandy Loam",
+                "Black Cotton Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 99.22,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 96.47,
+                    "dap_kg_per_acre": 49.78,
+                    "potash_kg_per_acre": 37.49
+                },
+                "pesticide_liters_per_acre": 1.89
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 11.47,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 4385,
+                "msp": 5161
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.0,
+                "Punjab": 1.03,
+                "Maharashtra": 0.9,
+                "Karnataka": 0.94,
+                "Uttar Pradesh": 1.11
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.54,
+                "flood_risk": 0.41,
+                "heat_stress_risk": 0.79
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 40,
+                "organic_transition_support": false
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.96,
+                    "yield_multiplier": 0.95,
+                    "cost_multiplier": 0.86,
+                    "disease_resistance_index": 0.63
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 0.86,
+                    "yield_multiplier": 1.28,
+                    "cost_multiplier": 1.49,
+                    "disease_resistance_index": 0.69
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 1.04,
+                    "yield_multiplier": 1.26,
+                    "cost_multiplier": 1.07,
+                    "disease_resistance_index": 0.83
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.12,
+                    "yield_multiplier": 1.14,
+                    "cost_multiplier": 1.24,
+                    "disease_resistance_index": 0.6
+                }
+            }
+        },
+        "Sesame": {
+            "category": "Oilseed",
+            "duration_days": 283,
+            "water_requirement": "high",
+            "season": [
+                "KHARIF",
+                "PERENNIAL"
+            ],
+            "suitable_soil": [
+                "Sandy Loam",
+                "Alluvial Soil",
+                "Clay Loam"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 71.64,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 111.71,
+                    "dap_kg_per_acre": 13.69,
+                    "potash_kg_per_acre": 40.77
+                },
+                "pesticide_liters_per_acre": 3.63
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 9.91,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 3789,
+                "msp": 3298
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.18,
+                "Punjab": 0.99,
+                "Maharashtra": 1.0,
+                "Karnataka": 1.07,
+                "Uttar Pradesh": 0.89
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.17,
+                "flood_risk": 0.7,
+                "heat_stress_risk": 0.37
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 50,
+                "organic_transition_support": false
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 1.17,
+                    "yield_multiplier": 0.91,
+                    "cost_multiplier": 1.49,
+                    "disease_resistance_index": 0.8
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 0.96,
+                    "yield_multiplier": 1.06,
+                    "cost_multiplier": 0.83,
+                    "disease_resistance_index": 0.76
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 0.94,
+                    "yield_multiplier": 1.24,
+                    "cost_multiplier": 1.41,
+                    "disease_resistance_index": 0.6
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.19,
+                    "yield_multiplier": 0.93,
+                    "cost_multiplier": 0.95,
+                    "disease_resistance_index": 0.72
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 2.0,
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 20.0,
+                        "Urea": 10.0
+                    }
+                }
+            }
+        },
+        "Castor": {
+            "category": "Oilseed",
+            "duration_days": 179,
+            "water_requirement": "high",
+            "season": [
+                "KHARIF"
+            ],
+            "suitable_soil": [
+                "Clay Loam",
+                "Sandy Loam",
+                "Black Cotton Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 26.12,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 23.56,
+                    "dap_kg_per_acre": 37.12,
+                    "potash_kg_per_acre": 36.99
+                },
+                "pesticide_liters_per_acre": 1.95
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 10.65,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 2670,
+                "msp": 3639
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 0.9,
+                "Punjab": 0.99,
+                "Maharashtra": 0.89,
+                "Karnataka": 1.12,
+                "Uttar Pradesh": 1.25
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.57,
+                "flood_risk": 0.29,
+                "heat_stress_risk": 0.11
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 50,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 1.12,
+                    "yield_multiplier": 0.92,
+                    "cost_multiplier": 1.24,
+                    "disease_resistance_index": 0.8
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 1.02,
+                    "yield_multiplier": 0.96,
+                    "cost_multiplier": 0.99,
+                    "disease_resistance_index": 0.6
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 1.0,
+                    "yield_multiplier": 0.93,
+                    "cost_multiplier": 1.08,
+                    "disease_resistance_index": 0.75
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.2,
+                    "yield_multiplier": 1.07,
+                    "cost_multiplier": 1.32,
+                    "disease_resistance_index": 0.65
+                }
+            }
+        },
+        "Tomato": {
+            "category": "Vegetable",
+            "duration_days": 140,
+            "water_requirement": "high",
+            "season": [
+                "KHARIF",
+                "RABI",
+                "SUMMER"
+            ],
+            "suitable_soil": [
+                "Sandy Loam",
+                "Loamy Soil",
+                "Black Cotton Soil"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 0.1,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 80.0,
+                    "MOP": 40.0,
+                    "Urea": 40.0,
+                    "Zinc Sulphate": 10.0
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 0.1,
+                "seed_treatment": "Thiram or Captan @ 2.5g/kg seed",
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 80.0,
+                        "MOP": 40.0,
+                        "Zinc Sulphate": 10.0
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 30,
+                            "Urea": 20.0
+                        },
+                        {
+                            "days": 60,
+                            "Urea": 20.0
+                        }
+                    ]
+                },
+                "herbicides": {
+                    "pre_emergence": "Pendimethalin 30% EC @ 1L/acre",
+                    "post_emergence": "Hand weeding at 30 and 45 days"
+                },
+                "pest_control": {
+                    "fruit_borer": "Flubendiamide 39.35% SC @ 50ml/acre",
+                    "blight": "Mancozeb 75% WP @ 600g/acre"
+                }
+            },
+            "seed_varieties": {
+                "Hybrid": {
+                    "seed_rate_multiplier": 1.0,
+                    "yield_multiplier": 1.5,
+                    "cost_multiplier": 5.0
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 1.2,
+                    "yield_multiplier": 1.0,
+                    "cost_multiplier": 1.0
+                }
+            }
+        },
+        "Onion": {
+            "category": "Vegetable",
+            "duration_days": 150,
+            "water_requirement": "medium",
+            "season": [
+                "RABI",
+                "KHARIF"
+            ],
+            "suitable_soil": [
+                "Sandy Loam",
+                "Loamy Soil"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 4.0,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 80.0,
+                    "MOP": 40.0,
+                    "Urea": 40.0
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 4.0,
+                "seed_treatment": "Carbendazim @ 2g/kg seed",
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 80.0,
+                        "MOP": 40.0
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 30,
+                            "Urea": 20.0
+                        },
+                        {
+                            "days": 45,
+                            "Urea": 20.0
+                        }
+                    ]
+                },
+                "herbicides": {
+                    "pre_emergence": "Oxyfluorfen 23.5% EC @ 200ml/acre",
+                    "post_emergence": "Quizalofop Ethyl 5% EC @ 400ml/acre"
+                },
+                "pest_control": {
+                    "thrips": "Fipronil 5% SC @ 400ml/acre",
+                    "purple_blotch": "Tebuconazole 25.9% EC @ 200ml/acre"
+                }
+            },
+            "seed_varieties": {
+                "Standard": {
+                    "seed_rate_multiplier": 1.0,
+                    "yield_multiplier": 1.0,
+                    "cost_multiplier": 1.0
+                }
+            }
+        },
+        "Potato": {
+            "category": "Vegetable",
+            "duration_days": 100,
+            "water_requirement": "high",
+            "season": [
+                "RABI"
+            ],
+            "suitable_soil": [
+                "Sandy Loam",
+                "Loamy Soil"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 1000.0,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 150.0,
+                    "MOP": 80.0,
+                    "Urea": 80.0
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 1000.0,
+                "seed_treatment": "Boric Acid 3% for 20 mins",
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 150.0,
+                        "MOP": 80.0
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 30,
+                            "Urea": 40.0
+                        },
+                        {
+                            "days": 50,
+                            "Urea": 40.0
+                        }
+                    ]
+                },
+                "herbicides": {
+                    "pre_emergence": "Metribuzin 70% WP @ 300g/acre"
+                },
+                "pest_control": {
+                    "late_blight": "Cymoxanil + Mancozeb @ 600g/acre",
+                    "aphids": "Imidacloprid 17.8% SL @ 60ml/acre"
+                }
+            }
+        },
+        "Brinjal": {
+            "category": "Vegetable",
+            "duration_days": 150,
+            "water_requirement": "medium",
+            "season": [
+                "KHARIF",
+                "RABI",
+                "SUMMER"
+            ],
+            "suitable_soil": [
+                "Loamy Soil",
+                "Clay Loam"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 0.2,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 75.0,
+                    "MOP": 80.0,
+                    "Urea": 20.0
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 0.2,
+                "seed_treatment": "Trichoderma viride @ 4g/kg seed",
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 75.0,
+                        "MOP": 80.0
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 30,
+                            "Urea": 10.0
+                        },
+                        {
+                            "days": 60,
+                            "Urea": 10.0
+                        }
+                    ]
+                },
+                "pest_control": {
+                    "shoot_fruit_borer": "Emamectin Benzoate 5% SG @ 80g/acre",
+                    "wilt": "Copper Oxychloride @ 500g/acre drenching"
+                }
+            }
+        },
+        "Cabbage": {
+            "category": "Vegetable",
+            "duration_days": 120,
+            "water_requirement": "high",
+            "season": [
+                "RABI"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 0.25,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 100,
+                    "MOP": 50,
+                    "Urea": 60
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 0.25,
+                "seed_treatment": "Hot water treatment (50C for 30 mins)",
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 100,
+                        "MOP": 50
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 30,
+                            "Urea": 30
+                        },
+                        {
+                            "days": 60,
+                            "Urea": 30
+                        }
+                    ]
+                },
+                "pest_control": {
+                    "dbm": "Chlorantraniliprole 18.5% SC @ 60ml/acre"
+                }
+            }
+        },
+        "Cauliflower": {
+            "category": "Vegetable",
+            "duration_days": 120,
+            "water_requirement": "high",
+            "season": [
+                "RABI"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 0.2,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 100,
+                    "MOP": 40,
+                    "Urea": 60
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 0.2,
+                "seed_treatment": "Captan @ 3g/kg seed",
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 100,
+                        "MOP": 40
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 30,
+                            "Urea": 30
+                        },
+                        {
+                            "days": 50,
+                            "Urea": 30
+                        }
+                    ]
+                },
+                "pest_control": {
+                    "caterpillar": "Indoxacarb 14.5% SC @ 150ml/acre"
+                }
+            }
+        },
+        "Carrot": {
+            "category": "Vegetable",
+            "duration_days": 100,
+            "water_requirement": "medium",
+            "season": [
+                "RABI"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 3.0,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 40,
+                    "MOP": 40,
+                    "Urea": 40
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 3.0,
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 40,
+                        "MOP": 40
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 30,
+                            "Urea": 40
+                        }
+                    ]
+                }
+            }
+        },
+        "Chili": {
+            "category": "Vegetable",
+            "duration_days": 331,
+            "water_requirement": "high",
+            "season": [
+                "KHARIF",
+                "PERENNIAL"
+            ],
+            "suitable_soil": [
+                "Black Cotton Soil",
+                "Clay Loam",
+                "Red Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 70.66,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 87.02,
+                    "dap_kg_per_acre": 21.91,
+                    "potash_kg_per_acre": 27.5
+                },
+                "pesticide_liters_per_acre": 3.64
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 17.45,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 5512,
+                "msp": 4677
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 0.99,
+                "Punjab": 1.05,
+                "Maharashtra": 1.12,
+                "Karnataka": 1.05,
+                "Uttar Pradesh": 1.21
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.74,
+                "flood_risk": 0.49,
+                "heat_stress_risk": 0.59
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 60,
+                "organic_transition_support": false
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 1.15,
+                    "yield_multiplier": 1.15,
+                    "cost_multiplier": 0.86,
+                    "disease_resistance_index": 0.72
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 1.12,
+                    "yield_multiplier": 1.1,
+                    "cost_multiplier": 1.5,
+                    "disease_resistance_index": 0.91
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 1.07,
+                    "yield_multiplier": 0.93,
+                    "cost_multiplier": 1.28,
+                    "disease_resistance_index": 0.76
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.05,
+                    "yield_multiplier": 1.09,
+                    "cost_multiplier": 0.88,
+                    "disease_resistance_index": 0.84
+                }
+            }
+        },
+        "Capsicum": {
+            "category": "Vegetable",
+            "duration_days": 150,
+            "water_requirement": "high",
+            "season": [
+                "KHARIF",
+                "RABI"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 0.15,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 100,
+                    "MOP": 60,
+                    "Urea": 80
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 0.15,
+                "seed_treatment": "Thiram @ 3g/kg seed",
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 100,
+                        "MOP": 60
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 30,
+                            "Urea": 40
+                        },
+                        {
+                            "days": 60,
+                            "Urea": 40
+                        }
+                    ]
+                },
+                "pest_control": {
+                    "mites": "Abamectin 1.9% EC @ 150ml/acre"
+                }
+            }
+        },
+        "Okra": {
+            "category": "Vegetable",
+            "duration_days": 100,
+            "water_requirement": "medium",
+            "season": [
+                "SUMMER",
+                "KHARIF"
+            ],
+            "suitable_soil": [
+                "Sandy Loam",
+                "Loamy Soil"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 4.0,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 50.0,
+                    "MOP": 30.0,
+                    "Urea": 40.0
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 4.0,
+                "seed_treatment": "Imidacloprid 70% WS @ 5g/kg seed",
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 50.0,
+                        "MOP": 30.0
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 30,
+                            "Urea": 20.0
+                        },
+                        {
+                            "days": 50,
+                            "Urea": 20.0
+                        }
+                    ]
+                },
+                "pest_control": {
+                    "yvmv_vector": "Acetamiprid 20% SP @ 50g/acre",
+                    "fruit_borer": "Spinosad 45% SC @ 60ml/acre"
+                }
+            }
+        },
+        "Mango": {
+            "category": "Fruit",
+            "duration_days": 365,
+            "water_requirement": "medium",
+            "season": [
+                "PERENNIAL"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 40.0,
+                "seed_unit": "plants",
+                "fertilizers": {
+                    "Urea": 80,
+                    "DAP": 40,
+                    "MOP": 60
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 40.0,
+                "seed_treatment": "Root dip in Carbendazim 0.1%",
+                "fertilizers": {
+                    "basal": {
+                        "Urea": 40.0,
+                        "DAP": 40.0,
+                        "MOP": 30.0
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 180,
+                            "Urea": 40.0,
+                            "MOP": 30.0
+                        }
+                    ]
+                },
+                "pest_control": {
+                    "hopper": "Imidacloprid 17.8% SL @ 3ml/10L water",
+                    "powdery_mildew": "Wettable Sulphur @ 2g/L"
+                }
+            }
+        },
+        "Banana": {
+            "category": "Fruit",
+            "duration_days": 330,
+            "water_requirement": "high",
+            "season": [
+                "PERENNIAL"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 1000.0,
+                "seed_unit": "plants",
+                "fertilizers": {
+                    "Urea": 200,
+                    "DAP": 100,
+                    "MOP": 300
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 1000.0,
+                "seed_treatment": "Carbendazim 2g + Monocrotophos 1.5ml per L",
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 100.0,
+                        "MOP": 100.0
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 60,
+                            "Urea": 70.0,
+                            "MOP": 70.0
+                        },
+                        {
+                            "days": 120,
+                            "Urea": 70.0,
+                            "MOP": 70.0
+                        },
+                        {
+                            "days": 180,
+                            "Urea": 60.0,
+                            "MOP": 60.0
+                        }
+                    ]
+                }
+            }
+        },
+        "Papaya": {
+            "category": "Fruit",
+            "duration_days": 300,
+            "water_requirement": "high",
+            "season": [
+                "PERENNIAL"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 900.0,
+                "seed_unit": "plants",
+                "fertilizers": {
+                    "DAP": 80,
+                    "MOP": 100,
+                    "Urea": 150
+                }
+            }
+        },
+        "Guava": {
+            "category": "Fruit",
+            "duration_days": 365,
+            "water_requirement": "medium",
+            "season": [
+                "PERENNIAL"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 200.0,
+                "seed_unit": "plants",
+                "fertilizers": {
+                    "DAP": 40,
+                    "MOP": 40,
+                    "Urea": 60
+                }
+            }
+        },
+        "Pomegranate": {
+            "category": "Fruit",
+            "duration_days": 365,
+            "water_requirement": "medium",
+            "season": [
+                "PERENNIAL"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 300.0,
+                "seed_unit": "plants",
+                "fertilizers": {
+                    "DAP": 60,
+                    "MOP": 60,
+                    "Urea": 100
+                }
+            }
+        },
+        "Apple": {
+            "category": "Fruit",
+            "duration_days": 248,
+            "water_requirement": "very_high",
+            "season": [
+                "SUMMER",
+                "PERENNIAL"
+            ],
+            "suitable_soil": [
+                "Loamy Soil",
+                "Clay Loam",
+                "Sandy Loam"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 20.78,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 30.09,
+                    "dap_kg_per_acre": 56.18,
+                    "potash_kg_per_acre": 17.8
+                },
+                "pesticide_liters_per_acre": 3.19
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 5.34,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 2176,
+                "msp": 1620
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.24,
+                "Punjab": 0.99,
+                "Maharashtra": 1.13,
+                "Karnataka": 0.98,
+                "Uttar Pradesh": 1.21
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.19,
+                "flood_risk": 0.51,
+                "heat_stress_risk": 0.12
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 50,
+                "organic_transition_support": false
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 1.09,
+                    "yield_multiplier": 1.15,
+                    "cost_multiplier": 1.0,
+                    "disease_resistance_index": 0.68
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 1.11,
+                    "yield_multiplier": 1.03,
+                    "cost_multiplier": 1.43,
+                    "disease_resistance_index": 0.83
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 0.92,
+                    "yield_multiplier": 1.15,
+                    "cost_multiplier": 1.0,
+                    "disease_resistance_index": 0.93
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 0.84,
+                    "yield_multiplier": 1.1,
+                    "cost_multiplier": 1.28,
+                    "disease_resistance_index": 0.53
+                }
+            }
+        },
+        "Turmeric": {
+            "category": "Spice",
+            "duration_days": 250,
+            "water_requirement": "high",
+            "season": [
+                "KHARIF"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 1000.0,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 100,
+                    "MOP": 80,
+                    "Urea": 60
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 1000.0,
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 100,
+                        "MOP": 80
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 60,
+                            "Urea": 30
+                        },
+                        {
+                            "days": 120,
+                            "Urea": 30
+                        }
+                    ]
+                }
+            }
+        },
+        "Coriander": {
+            "category": "Vegetable",
+            "duration_days": 45,
+            "water_requirement": "medium",
+            "season": [
+                "RABI",
+                "KHARIF"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 5.0,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 20,
+                    "Urea": 20
+                }
+            }
+        },
+        "Cumin": {
+            "category": "Spice",
+            "duration_days": 153,
+            "water_requirement": "low",
+            "season": [
+                "SUMMER",
+                "PERENNIAL"
+            ],
+            "suitable_soil": [
+                "Sandy Loam",
+                "Red Soil",
+                "Black Cotton Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 16.36,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 67.49,
+                    "dap_kg_per_acre": 60.14,
+                    "potash_kg_per_acre": 24.98
+                },
+                "pesticide_liters_per_acre": 1.09
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 23.35,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 7902,
+                "msp": 1972
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.16,
+                "Punjab": 1.09,
+                "Maharashtra": 1.1,
+                "Karnataka": 1.01,
+                "Uttar Pradesh": 1.16
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.24,
+                "flood_risk": 0.46,
+                "heat_stress_risk": 0.59
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 40,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.86,
+                    "yield_multiplier": 1.09,
+                    "cost_multiplier": 1.22,
+                    "disease_resistance_index": 0.76
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 0.84,
+                    "yield_multiplier": 1.28,
+                    "cost_multiplier": 1.43,
+                    "disease_resistance_index": 0.91
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 0.91,
+                    "yield_multiplier": 1.1,
+                    "cost_multiplier": 1.28,
+                    "disease_resistance_index": 0.88
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 0.89,
+                    "yield_multiplier": 1.13,
+                    "cost_multiplier": 1.06,
+                    "disease_resistance_index": 0.87
+                }
+            }
+        },
+        "Black Pepper": {
+            "category": "Spice",
+            "duration_days": 365,
+            "water_requirement": "high",
+            "season": [
+                "PERENNIAL"
+            ],
+            "suitable_soil": [
+                "Alluvial Soil",
+                "Clay Loam",
+                "Red Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 400.0,
+                "seed_unit": "vines",
+                "fertilizers": {
+                    "DAP": 40,
+                    "MOP": 100,
+                    "Urea": 80
+                }
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 7.61,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 7996,
+                "msp": 5069
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.04,
+                "Punjab": 1.13,
+                "Maharashtra": 1.0,
+                "Karnataka": 0.85,
+                "Uttar Pradesh": 1.03
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.25,
+                "flood_risk": 0.59,
+                "heat_stress_risk": 0.47
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 40,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.84,
+                    "yield_multiplier": 1.23,
+                    "cost_multiplier": 1.22,
+                    "disease_resistance_index": 0.77
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 1.19,
+                    "yield_multiplier": 0.91,
+                    "cost_multiplier": 1.43,
+                    "disease_resistance_index": 0.84
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 0.84,
+                    "yield_multiplier": 0.98,
+                    "cost_multiplier": 1.31,
+                    "disease_resistance_index": 0.68
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.16,
+                    "yield_multiplier": 0.96,
+                    "cost_multiplier": 1.46,
+                    "disease_resistance_index": 0.84
+                }
+            }
+        },
+        "Cardamom": {
+            "category": "Spice",
+            "duration_days": 365,
+            "water_requirement": "high",
+            "season": [
+                "PERENNIAL"
+            ],
+            "suitable_soil": [
+                "Sandy Loam",
+                "Alluvial Soil",
+                "Clay Loam"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 400.0,
+                "seed_unit": "suckers",
+                "fertilizers": {
+                    "DAP": 60,
+                    "MOP": 100,
+                    "Urea": 60
+                }
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 22.85,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 6563,
+                "msp": 4216
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 0.88,
+                "Punjab": 1.05,
+                "Maharashtra": 1.12,
+                "Karnataka": 1.05,
+                "Uttar Pradesh": 1.07
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.35,
+                "flood_risk": 0.67,
+                "heat_stress_risk": 0.58
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 40,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.93,
+                    "yield_multiplier": 0.98,
+                    "cost_multiplier": 1.41,
+                    "disease_resistance_index": 0.75
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 0.97,
+                    "yield_multiplier": 1.08,
+                    "cost_multiplier": 1.07,
+                    "disease_resistance_index": 0.92
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 0.88,
+                    "yield_multiplier": 1.12,
+                    "cost_multiplier": 0.86,
+                    "disease_resistance_index": 0.9
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.13,
+                    "yield_multiplier": 1.01,
+                    "cost_multiplier": 1.16,
+                    "disease_resistance_index": 0.55
+                }
+            }
+        },
+        "Sugarcane": {
+            "category": "Plantation",
+            "duration_days": 335,
+            "water_requirement": "low",
+            "season": [
+                "SUMMER",
+                "PERENNIAL"
+            ],
+            "suitable_soil": [
+                "Loamy Soil",
+                "Red Soil",
+                "Sandy Loam"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 22.62,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 87.85,
+                    "dap_kg_per_acre": 55.37,
+                    "potash_kg_per_acre": 9.9
+                },
+                "pesticide_liters_per_acre": 4.24
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 22.16,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 3439,
+                "msp": 6081
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.06,
+                "Punjab": 1.01,
+                "Maharashtra": 1.08,
+                "Karnataka": 0.91,
+                "Uttar Pradesh": 1.11
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.13,
+                "flood_risk": 0.77,
+                "heat_stress_risk": 0.24
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 40,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 1.14,
+                    "yield_multiplier": 1.13,
+                    "cost_multiplier": 1.05,
+                    "disease_resistance_index": 0.86
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 0.85,
+                    "yield_multiplier": 1.27,
+                    "cost_multiplier": 1.35,
+                    "disease_resistance_index": 0.55
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 1.2,
+                    "yield_multiplier": 1.04,
+                    "cost_multiplier": 1.3,
+                    "disease_resistance_index": 0.71
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.06,
+                    "yield_multiplier": 0.93,
+                    "cost_multiplier": 1.07,
+                    "disease_resistance_index": 0.83
+                }
+            }
+        },
+        "Tea": {
+            "category": "Plantation",
+            "duration_days": 269,
+            "water_requirement": "low",
+            "season": [
+                "RABI"
+            ],
+            "suitable_soil": [
+                "Loamy Soil",
+                "Alluvial Soil",
+                "Red Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 84.74,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 15.62,
+                    "dap_kg_per_acre": 76.77,
+                    "potash_kg_per_acre": 17.33
+                },
+                "pesticide_liters_per_acre": 4.53
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 6.16,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 6694,
+                "msp": 1734
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.04,
+                "Punjab": 0.94,
+                "Maharashtra": 0.98,
+                "Karnataka": 1.24,
+                "Uttar Pradesh": 1.05
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.58,
+                "flood_risk": 0.49,
+                "heat_stress_risk": 0.25
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 60,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 1.18,
+                    "yield_multiplier": 1.14,
+                    "cost_multiplier": 1.14,
+                    "disease_resistance_index": 0.61
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 1.14,
+                    "yield_multiplier": 1.08,
+                    "cost_multiplier": 0.8,
+                    "disease_resistance_index": 0.57
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 1.08,
+                    "yield_multiplier": 1.13,
+                    "cost_multiplier": 0.84,
+                    "disease_resistance_index": 0.74
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.19,
+                    "yield_multiplier": 1.02,
+                    "cost_multiplier": 1.46,
+                    "disease_resistance_index": 0.9
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 4000.0,
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 100.0,
+                        "MOP": 100.0,
+                        "Urea": 100.0
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 180,
+                            "Urea": 100.0
+                        }
+                    ]
+                }
+            }
+        },
+        "Coffee": {
+            "category": "Plantation",
+            "duration_days": 210,
+            "water_requirement": "low",
+            "season": [
+                "RABI",
+                "PERENNIAL"
+            ],
+            "suitable_soil": [
+                "Black Cotton Soil",
+                "Clay Loam",
+                "Loamy Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 5.73,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 87.79,
+                    "dap_kg_per_acre": 58.4,
+                    "potash_kg_per_acre": 9.37
+                },
+                "pesticide_liters_per_acre": 5.91
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 12.43,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 3547,
+                "msp": 6469
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.23,
+                "Punjab": 0.97,
+                "Maharashtra": 1.25,
+                "Karnataka": 0.87,
+                "Uttar Pradesh": 1.13
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.36,
+                "flood_risk": 0.57,
+                "heat_stress_risk": 0.41
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 60,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.85,
+                    "yield_multiplier": 1.1,
+                    "cost_multiplier": 1.3,
+                    "disease_resistance_index": 0.61
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 0.84,
+                    "yield_multiplier": 0.96,
+                    "cost_multiplier": 0.91,
+                    "disease_resistance_index": 0.85
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 1.2,
+                    "yield_multiplier": 0.98,
+                    "cost_multiplier": 1.41,
+                    "disease_resistance_index": 0.58
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 1.1,
+                    "yield_multiplier": 1.25,
+                    "cost_multiplier": 1.15,
+                    "disease_resistance_index": 0.73
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 600.0,
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 80.0,
+                        "MOP": 80.0,
+                        "Urea": 40.0
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 180,
+                            "Urea": 40.0,
+                            "MOP": 40.0
+                        }
+                    ]
+                }
+            }
+        },
+        "Rubber": {
+            "category": "Plantation",
+            "duration_days": 295,
+            "water_requirement": "very_high",
+            "season": [
+                "PERENNIAL",
+                "KHARIF"
+            ],
+            "suitable_soil": [
+                "Red Soil",
+                "Clay Loam",
+                "Black Cotton Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 55.19,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 70.23,
+                    "dap_kg_per_acre": 20.87,
+                    "potash_kg_per_acre": 25.94
+                },
+                "pesticide_liters_per_acre": 3.0
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 10.98,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 4173,
+                "msp": 6251
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.19,
+                "Punjab": 1.22,
+                "Maharashtra": 1.04,
+                "Karnataka": 0.93,
+                "Uttar Pradesh": 0.93
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.11,
+                "flood_risk": 0.75,
+                "heat_stress_risk": 0.43
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 50,
+                "organic_transition_support": true
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 1.17,
+                    "yield_multiplier": 0.99,
+                    "cost_multiplier": 0.92,
+                    "disease_resistance_index": 0.73
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 0.95,
+                    "yield_multiplier": 1.17,
+                    "cost_multiplier": 0.96,
+                    "disease_resistance_index": 0.74
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 0.9,
+                    "yield_multiplier": 1.05,
+                    "cost_multiplier": 1.4,
+                    "disease_resistance_index": 0.75
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 0.86,
+                    "yield_multiplier": 1.12,
+                    "cost_multiplier": 0.82,
+                    "disease_resistance_index": 0.92
+                }
+            }
+        },
+        "Coconut": {
+            "category": "Plantation",
+            "duration_days": 278,
+            "water_requirement": "very_high",
+            "season": [
+                "KHARIF",
+                "SUMMER"
+            ],
+            "suitable_soil": [
+                "Black Cotton Soil",
+                "Sandy Loam",
+                "Loamy Soil"
+            ],
+            "irrigation_options": [
+                "Canal",
+                "Borewell",
+                "Drip",
+                "Rainfed"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 33.87,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "urea_kg_per_acre": 107.94,
+                    "dap_kg_per_acre": 12.16,
+                    "potash_kg_per_acre": 11.75
+                },
+                "pesticide_liters_per_acre": 3.6
+            },
+            "yield_profile": {
+                "base_yield_per_acre": 28.02,
+                "yield_unit": "quintal"
+            },
+            "price_profile": {
+                "base_market_price_per_unit": 3331,
+                "msp": 3686
+            },
+            "state_yield_modifiers": {
+                "Tamil Nadu": 1.13,
+                "Punjab": 1.06,
+                "Maharashtra": 0.9,
+                "Karnataka": 0.94,
+                "Uttar Pradesh": 0.92
+            },
+            "district_price_variation_range": {
+                "min_multiplier": 0.9,
+                "max_multiplier": 1.3
+            },
+            "irrigation_cost_range": {
+                "Canal": [
+                    1000,
+                    2000
+                ],
+                "Borewell": [
+                    2000,
+                    3500
+                ],
+                "Drip": [
+                    3000,
+                    5000
+                ],
+                "Rainfed": [
+                    500,
+                    1200
+                ]
+            },
+            "pest_profile": {
+                "common_pests": [
+                    "Stem Borer",
+                    "Aphids",
+                    "Leaf Miner"
+                ],
+                "severity_index_range": [
+                    2,
+                    9
+                ]
+            },
+            "climate_risk_profile": {
+                "drought_risk": 0.12,
+                "flood_risk": 0.19,
+                "heat_stress_risk": 0.55
+            },
+            "subsidy_eligibility": {
+                "pmfby": true,
+                "drip_irrigation_subsidy_percent": 50,
+                "organic_transition_support": false
+            },
+            "seed_varieties": {
+                "Hybrid Plus": {
+                    "seed_rate_multiplier": 0.86,
+                    "yield_multiplier": 1.03,
+                    "cost_multiplier": 0.99,
+                    "disease_resistance_index": 0.53
+                },
+                "Premium Gold": {
+                    "seed_rate_multiplier": 0.84,
+                    "yield_multiplier": 1.02,
+                    "cost_multiplier": 0.86,
+                    "disease_resistance_index": 0.75
+                },
+                "Standard": {
+                    "seed_rate_multiplier": 0.98,
+                    "yield_multiplier": 1.12,
+                    "cost_multiplier": 1.29,
+                    "disease_resistance_index": 0.84
+                },
+                "Desi": {
+                    "seed_rate_multiplier": 0.95,
+                    "yield_multiplier": 1.3,
+                    "cost_multiplier": 1.2,
+                    "disease_resistance_index": 0.9
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 70.0,
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 50.0,
+                        "MOP": 100.0,
+                        "Urea": 50.0
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 180,
+                            "Urea": 30.0,
+                            "MOP": 50.0
+                        }
+                    ]
+                }
+            }
+        },
+        "Radish": {
+            "category": "Vegetable",
+            "duration_days": 60,
+            "water_requirement": "medium",
+            "season": [
+                "RABI",
+                "KHARIF"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 4.0,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 30,
+                    "MOP": 20,
+                    "Urea": 30
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 4.0,
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 30,
+                        "MOP": 20
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 25,
+                            "Urea": 30
+                        }
+                    ]
+                }
+            }
+        },
+        "Bitter Gourd": {
+            "category": "Vegetable",
+            "duration_days": 110,
+            "water_requirement": "medium",
+            "season": [
+                "SUMMER",
+                "KHARIF"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 2.0,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 50,
+                    "MOP": 40,
+                    "Urea": 30
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 2.0,
+                "seed_treatment": "Carbendazim @ 2g per kg",
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 50,
+                        "MOP": 40
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 30,
+                            "Urea": 30
+                        }
+                    ]
+                },
+                "pest_control": {
+                    "fruit_fly": "Pheromone traps @ 10/acre"
+                }
+            }
+        },
+        "Bottle Gourd": {
+            "category": "Vegetable",
+            "duration_days": 120,
+            "water_requirement": "medium",
+            "season": [
+                "SUMMER",
+                "KHARIF"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 1.5,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 40,
+                    "MOP": 30,
+                    "Urea": 30
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 1.5,
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 40,
+                        "MOP": 30
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 35,
+                            "Urea": 30
+                        }
+                    ]
+                }
+            }
+        },
+        "Ridge Gourd": {
+            "category": "Vegetable",
+            "duration_days": 100,
+            "water_requirement": "medium",
+            "season": [
+                "SUMMER",
+                "KHARIF"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 2.0,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 40,
+                    "MOP": 30,
+                    "Urea": 30
+                }
+            }
+        },
+        "Spinach": {
+            "category": "Vegetable",
+            "duration_days": 50,
+            "water_requirement": "high",
+            "season": [
+                "RABI",
+                "KHARIF"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 8.0,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 40,
+                    "Urea": 60
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 8.0,
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 40
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 20,
+                            "Urea": 30
+                        },
+                        {
+                            "days": 35,
+                            "Urea": 30
+                        }
+                    ]
+                }
+            }
+        },
+        "Ginger": {
+            "category": "Spice",
+            "duration_days": 240,
+            "water_requirement": "high",
+            "season": [
+                "KHARIF"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 700.0,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 100,
+                    "MOP": 40,
+                    "Urea": 60
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 700.0,
+                "seed_treatment": "Mancozeb @ 3g/L for 30 mins",
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 100,
+                        "MOP": 40
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 60,
+                            "Urea": 30
+                        },
+                        {
+                            "days": 120,
+                            "Urea": 30
+                        }
+                    ]
+                },
+                "pest_control": {
+                    "rhizome_rot": "Trichoderma drenching"
+                }
+            }
+        },
+        "Garlic": {
+            "category": "Spice",
+            "duration_days": 150,
+            "water_requirement": "medium",
+            "season": [
+                "RABI"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 220.0,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 80,
+                    "MOP": 40,
+                    "Urea": 40
+                }
+            },
+            "detailed_recommendations": {
+                "seed_rate": 220.0,
+                "fertilizers": {
+                    "basal": {
+                        "DAP": 80,
+                        "MOP": 40
+                    },
+                    "top_dressing": [
+                        {
+                            "days": 30,
+                            "Urea": 20
+                        },
+                        {
+                            "days": 60,
+                            "Urea": 20
+                        }
+                    ]
+                }
+            }
+        },
+        "Pumpkin": {
+            "category": "Vegetable",
+            "duration_days": 120,
+            "water_requirement": "medium",
+            "season": [
+                "SUMMER",
+                "KHARIF"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 1.5,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 40,
+                    "MOP": 30,
+                    "Urea": 30
+                }
+            }
+        },
+        "Fenugreek": {
+            "category": "Vegetable",
+            "duration_days": 50,
+            "water_requirement": "medium",
+            "season": [
+                "RABI"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 10.0,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 30,
+                    "Urea": 20
+                }
+            }
+        },
+        "Linseed": {
+            "category": "Oilseed",
+            "duration_days": 130,
+            "water_requirement": "low",
+            "season": [
+                "RABI"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 10.0,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 40,
+                    "Urea": 20
+                }
+            }
+        },
+        "Guar Seed": {
+            "category": "Pulse",
+            "duration_days": 100,
+            "water_requirement": "low",
+            "season": [
+                "KHARIF"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 5.0,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 40
+                }
+            }
+        },
+        "Moth Bean": {
+            "category": "Pulse",
+            "duration_days": 90,
+            "water_requirement": "low",
+            "season": [
+                "KHARIF"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 4.0,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 20
+                }
+            }
+        },
+        "Grapes": {
+            "category": "Fruit",
+            "duration_days": 365,
+            "water_requirement": "high",
+            "season": [
+                "PERENNIAL"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 500.0,
+                "seed_unit": "cuttings",
+                "fertilizers": {
+                    "DAP": 150,
+                    "MOP": 200,
+                    "Urea": 200
+                }
+            }
+        },
+        "Pineapple": {
+            "category": "Fruit",
+            "duration_days": 540,
+            "water_requirement": "high",
+            "season": [
+                "PERENNIAL"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 15000.0,
+                "seed_unit": "slips",
+                "fertilizers": {
+                    "DAP": 200,
+                    "MOP": 300,
+                    "Urea": 400
+                }
+            }
+        },
+        "Watermelon": {
+            "category": "Fruit",
+            "duration_days": 90,
+            "water_requirement": "medium",
+            "season": [
+                "SUMMER"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 1.5,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 40,
+                    "MOP": 30,
+                    "Urea": 40
+                }
+            }
+        },
+        "Muskmelon": {
+            "category": "Fruit",
+            "duration_days": 90,
+            "water_requirement": "medium",
+            "season": [
+                "SUMMER"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 1.0,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 30,
+                    "MOP": 20,
+                    "Urea": 30
+                }
+            }
+        },
+        "Citrus": {
+            "category": "Fruit",
+            "duration_days": 365,
+            "water_requirement": "medium",
+            "season": [
+                "PERENNIAL"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 100.0,
+                "seed_unit": "plants",
+                "fertilizers": {
+                    "DAP": 50,
+                    "MOP": 50,
+                    "Urea": 80
+                }
+            }
+        },
+        "Cashew": {
+            "category": "Plantation",
+            "duration_days": 365,
+            "water_requirement": "low",
+            "season": [
+                "PERENNIAL"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 80.0,
+                "seed_unit": "plants",
+                "fertilizers": {
+                    "DAP": 20,
+                    "MOP": 20,
+                    "Urea": 80
+                }
+            }
+        },
+        "Tobacco": {
+            "category": "Cash Crop",
+            "duration_days": 130,
+            "water_requirement": "medium",
+            "season": [
+                "RABI"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 0.05,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 80,
+                    "MOP": 60,
+                    "Urea": 40
+                }
+            }
+        },
+        "Rose": {
+            "category": "Flower",
+            "duration_days": 365,
+            "water_requirement": "medium",
+            "season": [
+                "PERENNIAL"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 4000.0,
+                "seed_unit": "cuttings",
+                "fertilizers": {
+                    "DAP": 100,
+                    "MOP": 100,
+                    "Urea": 100
+                }
+            }
+        },
+        "Marigold": {
+            "category": "Flower",
+            "duration_days": 90,
+            "water_requirement": "medium",
+            "season": [
+                "KHARIF",
+                "RABI",
+                "SUMMER"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 0.6,
+                "seed_unit": "kg",
+                "fertilizers": {
+                    "DAP": 40,
+                    "MOP": 30,
+                    "Urea": 40
+                }
+            }
+        },
+        "Jasmine": {
+            "category": "Flower",
+            "duration_days": 365,
+            "water_requirement": "medium",
+            "season": [
+                "PERENNIAL"
+            ],
+            "base_input_config": {
+                "seed_rate_per_acre": 2000.0,
+                "seed_unit": "layers",
+                "fertilizers": {
+                    "DAP": 60,
+                    "MOP": 60,
+                    "Urea": 80
+                }
+            }
+        }
+    }
+}

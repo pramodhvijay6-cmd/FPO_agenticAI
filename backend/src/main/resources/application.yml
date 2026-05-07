@@ -1,0 +1,89 @@
+# ===================================================================
+# FPO Multi-Agent Intelligent System Configuration
+# Optimized for 15 Regional Languages & LLM Integration
+# ===================================================================
+
+spring:
+  application:
+    name: fpo-demand-forecasting-system
+  profiles:
+    active: dev # Switch to 'prod' for deployment
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/fpo_demand_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true&characterEncoding=UTF-8
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:proplayer143}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+      pool-name: FpoHikariPool
+
+  jpa:
+    hibernate:
+      ddl-auto: update # Automatically creates fields for Sentiment, Explanations, etc.
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+        # Critical for Unicode support across all 15 languages
+        connection.charSet: UTF-8
+        hbm2ddl.charset_name: UTF-8
+
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    default-property-inclusion: non_null
+
+# ===================================================================
+# Intelligent Agent & ML Pipeline Settings
+# ===================================================================
+fpo:
+  ml-service:
+    base-url: ${ML_SERVICE_URL:http://localhost:8001}
+    api-key: ${ML_SERVICE_API_KEY:backend-key-67890} # Added for the Agent Gateway
+    # Increased timeouts to allow Gemini 1.5 Flash to reason in regional dialects
+    connection-timeout: 10000
+    read-timeout: 45000
+
+  twilio:
+    account-sid: ${TWILIO_SID:ACf27a51d89bf6fc06af5b9ba0395adbd0}
+    auth-token: ${TWILIO_TOKEN:c7036860266d686722930f4a7a1f474e}
+    whatsapp-number: "+14155238886" # Double check this number in Twilio Console
+    sms-number: "+12707976206"
+
+  agents:
+    forecasting:
+      confidence-threshold: 0.65 # Flag for review if Gemini is < 65% sure
+    procurement:
+      approval-required-above: 500000 # Manual check for big bulk orders
+
+# ===================================================================
+# Infrastructure & Monitoring
+# ===================================================================
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+logging:
+  level:
+    root: INFO
+    com.fpo: DEBUG # See detailed Agent reasoning in logs
+    org.hibernate.SQL: INFO
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+
+---
+# Production Profile Override
+spring:
+  config:
+    activate:
+      on-profile: prod
+  jpa:
+    hibernate:
+      ddl-auto: validate # Safety: Don't let Hibernate change schema in prod

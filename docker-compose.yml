@@ -1,0 +1,62 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: fpo-db
+    restart: always
+    environment:
+      MYSQL_DATABASE: fpo_demand_db
+      MYSQL_ROOT_PASSWORD: proplayer143
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+  backend:
+    build:
+      context: ./backend
+    container_name: fpo-backend
+    restart: always
+    ports:
+      - "8080:8080"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      - SPRING_PROFILES_ACTIVE=dev
+      - SPRING_DATASOURCE_URL=jdbc:mysql://host.docker.internal:3306/fpo_demand_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true&characterEncoding=UTF-8
+      - DB_USERNAME=root
+      - DB_PASSWORD=proplayer143
+      - ML_SERVICE_URL=http://api-gateway:8001
+
+  api-gateway:
+    build:
+      context: .
+      dockerfile: api_gateway/Dockerfile
+    container_name: fpo-api-gateway
+    restart: always
+    ports:
+      - "8001:8001"
+    env_file:
+      - .env
+    environment:
+      - TWILIO_ACCOUNT_SID=${TWILIO_ACCOUNT_SID}
+      - TWILIO_AUTH_TOKEN=${TWILIO_AUTH_TOKEN}
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - GEMINI_MODEL=gemini-2.5-flash
+      - BACKEND_API_URL=http://backend:8080/api
+      - NGROK_URL=${NGROK_URL}
+    depends_on:
+      - backend
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: fpo-frontend
+    restart: always
+    ports:
+      - "5173:80"
+    depends_on:
+      - api-gateway
+      - backend
+
+volumes:
+  mysql_data:
